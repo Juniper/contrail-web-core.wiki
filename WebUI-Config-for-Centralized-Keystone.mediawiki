@@ -112,10 +112,10 @@ Now in keystone create 3 services ApiServer/OpServer/cgc
 
   $keystone service-create --name ApiServer --type ApiServer
   $keystone service-create --name OpServer --type OpServer
+  $keystone service-create --name cgc --type cgc
 
 Create 3 keystone endpoints 
 
-  $keystone service-create --name cgc --type cgc
   $keystone endpoint-create --region <RegionName> --service ApiServer --publicurl http://<node>:8082
   $keystone endpoint-create --region <RegionName> --service OpServer --publicurl http://<node>:8081
   $keystone endpoint-create --region <RegionName> --service cgc --publicurl http://<gohan/ukai server>:<port_gohan_running>
